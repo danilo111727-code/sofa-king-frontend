@@ -1,6 +1,6 @@
 {
-  "backup_date": "2026-11-15",
-  "total_products": 106,
+  "backup_date": "2026-11-22",
+  "total_products": 107,
   "products": [
     {
       "id": "retratil-istambul",
@@ -6592,7 +6592,7 @@
     },
     {
       "id": "ilha-orla",
-      "name": "Orla",
+      "name": "Orla Ilha 01",
       "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/dfecbc2b-3b47-4bef-81c9-157b44cfcfa1.jpg",
       "price": 7980,
       "sizes": [
@@ -6808,7 +6808,14 @@
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
       "displaySizeLabel": "2,40 m x 1,70",
-      "priceAdjustmentPercent": 0
+      "priceAdjustmentPercent": 0,
+      "configuration": {
+        "measurements": {
+          "totalDepth": 170,
+          "seatHeight": 42,
+          "armWidth": 10
+        }
+      }
     },
     {
       "id": "ilha-gomos",
@@ -11123,12 +11130,12 @@
     },
     {
       "id": "lounge-02",
-      "name": "Lounge 02",
+      "name": "Living Ilha 02",
       "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3a1c9254-3833-4c24-a1db-d219636765fd.jpg",
-      "price": 9580,
+      "price": 5000,
       "sizes": [
         {
-          "label": "1,60 m x 1,70",
+          "label": "1,60 m",
           "basePrice": 5000,
           "albumSurcharges": {
             "album-1530178d": 500,
@@ -11143,7 +11150,7 @@
           }
         },
         {
-          "label": "1,80 m x 1,70",
+          "label": "1,80 m",
           "basePrice": 5880,
           "albumSurcharges": {
             "album-1530178d": 750,
@@ -11158,7 +11165,7 @@
           }
         },
         {
-          "label": "2,00 m x 1,70",
+          "label": "2,00 m",
           "basePrice": 6380,
           "albumSurcharges": {
             "album-1530178d": 750,
@@ -11173,7 +11180,7 @@
           }
         },
         {
-          "label": "2,20 m x 1,70",
+          "label": "2,20 m",
           "basePrice": 7180,
           "albumSurcharges": {
             "album-1530178d": 800,
@@ -11188,7 +11195,7 @@
           }
         },
         {
-          "label": "2,40 m x 1,70",
+          "label": "2,40 m",
           "basePrice": 7980,
           "albumSurcharges": {
             "album-1530178d": 900,
@@ -11203,7 +11210,7 @@
           }
         },
         {
-          "label": "2,60 m x 1,70",
+          "label": "2,60 m",
           "basePrice": 8618,
           "albumSurcharges": {
             "album-1530178d": 950,
@@ -11218,7 +11225,7 @@
           }
         },
         {
-          "label": "2,80 m x 1,70",
+          "label": "2,80 m",
           "basePrice": 9256,
           "albumSurcharges": {
             "album-1530178d": 1050,
@@ -11233,7 +11240,7 @@
           }
         },
         {
-          "label": "3,00 m x 1,70",
+          "label": "3,00 m",
           "basePrice": 9580,
           "albumSurcharges": {
             "album-1530178d": 1100,
@@ -11248,7 +11255,7 @@
           }
         },
         {
-          "label": "3,20 m x 1,70",
+          "label": "3,20 m",
           "basePrice": 10218,
           "albumSurcharges": {
             "album-1530178d": 1200,
@@ -11263,7 +11270,7 @@
           }
         },
         {
-          "label": "3,40 m x 1,70",
+          "label": "3,40 m",
           "basePrice": 10818,
           "albumSurcharges": {
             "album-1530178d": 1300,
@@ -11278,7 +11285,7 @@
           }
         },
         {
-          "label": "3,60 m x 1,70",
+          "label": "3,60 m",
           "basePrice": 11418,
           "albumSurcharges": {
             "album-1530178d": 1350,
@@ -11293,7 +11300,7 @@
           }
         },
         {
-          "label": "3,80 m x 1,70",
+          "label": "3,80 m",
           "basePrice": 12018,
           "albumSurcharges": {
             "album-1530178d": 1400,
@@ -11308,7 +11315,7 @@
           }
         },
         {
-          "label": "4,00 m x 1,70",
+          "label": "4,00 m",
           "basePrice": 12618,
           "albumSurcharges": {
             "album-1530178d": 1500,
@@ -11338,8 +11345,15 @@
       "prazoEntrega": "",
       "disponibilidade": true,
       "longDescription": "Sofá Lounge 02, modular e extremamente confortável, com assento amplo estilo ilha e encosto móvel que permite ajustar a posição para diferentes momentos de uso. Ideal para ambientes modernos e versáteis. Estrutura em madeira de eucalipto, espuma D33 soft para máximo conforto e resistência.",
-      "displaySizeLabel": "3,00 m x 1,70",
-      "priceAdjustmentPercent": 0
+      "displaySizeLabel": "3,00 m ",
+      "priceAdjustmentPercent": 0,
+      "configuration": {
+        "measurements": {
+          "totalDepth": 170,
+          "seatHeight": 42
+        }
+      },
+      "designAutoral": false
     },
     {
       "id": "lounge-03",
@@ -12479,12 +12493,12 @@
     },
     {
       "id": "orla-02",
-      "name": "Orla 02",
+      "name": "Orla Ilha 02",
       "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/2003e0b6-ea1b-435e-b649-7e8f724d42dd.jpg",
       "price": 7980,
       "sizes": [
         {
-          "label": "1,60 m x 1,70",
+          "label": "1,60 m",
           "basePrice": 5000,
           "albumSurcharges": {
             "album-1530178d": 500,
@@ -12499,7 +12513,7 @@
           }
         },
         {
-          "label": "1,80 m x 1,70",
+          "label": "1,80 m",
           "basePrice": 5880,
           "albumSurcharges": {
             "album-1530178d": 750,
@@ -12514,7 +12528,7 @@
           }
         },
         {
-          "label": "2,00 m x 1,70",
+          "label": "2,00 m",
           "basePrice": 6380,
           "albumSurcharges": {
             "album-1530178d": 750,
@@ -12529,7 +12543,7 @@
           }
         },
         {
-          "label": "2,20 m x 1,70",
+          "label": "2,20 m",
           "basePrice": 7180,
           "albumSurcharges": {
             "album-1530178d": 800,
@@ -12544,7 +12558,7 @@
           }
         },
         {
-          "label": "2,40 m x 1,70",
+          "label": "2,40 m",
           "basePrice": 7980,
           "albumSurcharges": {
             "album-1530178d": 900,
@@ -12559,7 +12573,7 @@
           }
         },
         {
-          "label": "2,60 m x 1,70",
+          "label": "2,60 m",
           "basePrice": 8618,
           "albumSurcharges": {
             "album-1530178d": 950,
@@ -12574,7 +12588,7 @@
           }
         },
         {
-          "label": "2,80 m x 1,70",
+          "label": "2,80 m",
           "basePrice": 9256,
           "albumSurcharges": {
             "album-1530178d": 1050,
@@ -12589,7 +12603,7 @@
           }
         },
         {
-          "label": "3,00 m x 1,70",
+          "label": "3,00 m",
           "basePrice": 9580,
           "albumSurcharges": {
             "album-1530178d": 1100,
@@ -12604,7 +12618,7 @@
           }
         },
         {
-          "label": "3,20 m x 1,70",
+          "label": "3,20 m",
           "basePrice": 10218,
           "albumSurcharges": {
             "album-1530178d": 1200,
@@ -12619,7 +12633,7 @@
           }
         },
         {
-          "label": "3,40 m x 1,70",
+          "label": "3,40 m",
           "basePrice": 10818,
           "albumSurcharges": {
             "album-1530178d": 1300,
@@ -12634,7 +12648,7 @@
           }
         },
         {
-          "label": "3,60 m x 1,70",
+          "label": "3,60 m",
           "basePrice": 11418,
           "albumSurcharges": {
             "album-1530178d": 1350,
@@ -12649,7 +12663,7 @@
           }
         },
         {
-          "label": "3,80 m x 1,70",
+          "label": "3,80 m",
           "basePrice": 12018,
           "albumSurcharges": {
             "album-1530178d": 1400,
@@ -12664,7 +12678,7 @@
           }
         },
         {
-          "label": "4,00 m x 1,70",
+          "label": "4,00 m",
           "basePrice": 12618,
           "albumSurcharges": {
             "album-1530178d": 1500,
@@ -12692,11 +12706,18 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
-      "designAutoral": false,
+      "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
-      "displaySizeLabel": "2,40 m x 1,70",
-      "priceAdjustmentPercent": 0
+      "displaySizeLabel": "2,40 m",
+      "priceAdjustmentPercent": 0,
+      "configuration": {
+        "measurements": {
+          "totalDepth": 170,
+          "seatHeight": 45,
+          "armWidth": 10
+        }
+      }
     },
     {
       "id": "elegance-03",
@@ -16502,6 +16523,226 @@
       "priceAdjustmentPercent": 0,
       "designAutoral": true,
       "id": "atelier-reto-02"
+    },
+    {
+      "configuration": {},
+      "name": "Brooklyn sem caixa 01",
+      "price": 3433.77,
+      "description": "",
+      "longDescription": "",
+      "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3c009cdf-82ad-4b67-9de8-766746967307.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3c009cdf-82ad-4b67-9de8-766746967307.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/6ad90344-4ab3-49f1-b9fb-194217143e7c.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e84b4810-1181-4d88-8f41-e8e99be73287.jpg"
+      ],
+      "category": "sofa-cama",
+      "dimensions": "",
+      "colors": [],
+      "fabrics": [],
+      "disponibilidade": true,
+      "prazoEntrega": "",
+      "bestseller": false,
+      "sizes": [
+        {
+          "label": "1,60 m",
+          "basePrice": 3433.77,
+          "albumSurcharges": {
+            "album-1530178d": 500,
+            "album-2038d5a4": 700,
+            "album-f1a7ebc0": 700
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 225,
+            "esp-d45-selada": 300,
+            "esp-soft-molas": 300,
+            "esp-d33-soft-molas": 450
+          }
+        },
+        {
+          "label": "1,80 m",
+          "basePrice": 3862.87,
+          "albumSurcharges": {
+            "album-1530178d": 750,
+            "album-2038d5a4": 1050,
+            "album-f1a7ebc0": 1050
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 300,
+            "esp-d45-selada": 400,
+            "esp-soft-molas": 400,
+            "esp-d33-soft-molas": 600
+          }
+        },
+        {
+          "label": "2,00 m",
+          "basePrice": 4291.97,
+          "albumSurcharges": {
+            "album-1530178d": 750,
+            "album-2038d5a4": 1050,
+            "album-f1a7ebc0": 1050
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 300,
+            "esp-d45-selada": 400,
+            "esp-soft-molas": 400,
+            "esp-d33-soft-molas": 600
+          }
+        },
+        {
+          "label": "2,20 m",
+          "basePrice": 4721.07,
+          "albumSurcharges": {
+            "album-1530178d": 800,
+            "album-2038d5a4": 1120,
+            "album-f1a7ebc0": 1120
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 300,
+            "esp-d45-selada": 400,
+            "esp-soft-molas": 400,
+            "esp-d33-soft-molas": 600
+          }
+        },
+        {
+          "label": "2,40 m",
+          "basePrice": 5150.17,
+          "albumSurcharges": {
+            "album-1530178d": 900,
+            "album-2038d5a4": 1260,
+            "album-f1a7ebc0": 1260
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 300,
+            "esp-d45-selada": 400,
+            "esp-soft-molas": 400,
+            "esp-d33-soft-molas": 600
+          }
+        },
+        {
+          "label": "2,60 m",
+          "basePrice": 5579.27,
+          "albumSurcharges": {
+            "album-1530178d": 950,
+            "album-2038d5a4": 1330,
+            "album-f1a7ebc0": 1330
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 375,
+            "esp-d45-selada": 500,
+            "esp-soft-molas": 500,
+            "esp-d33-soft-molas": 750
+          }
+        },
+        {
+          "label": "2,80 m",
+          "basePrice": 6008.37,
+          "albumSurcharges": {
+            "album-1530178d": 1050,
+            "album-2038d5a4": 1470,
+            "album-f1a7ebc0": 1470
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 450,
+            "esp-d45-selada": 600,
+            "esp-soft-molas": 600,
+            "esp-d33-soft-molas": 900
+          }
+        },
+        {
+          "label": "3,00 m",
+          "basePrice": 6437.47,
+          "albumSurcharges": {
+            "album-1530178d": 1100,
+            "album-2038d5a4": 1540,
+            "album-f1a7ebc0": 1540
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 450,
+            "esp-d45-selada": 600,
+            "esp-soft-molas": 600,
+            "esp-d33-soft-molas": 900
+          }
+        },
+        {
+          "label": "3,20 m",
+          "basePrice": 6866.57,
+          "albumSurcharges": {
+            "album-1530178d": 1200,
+            "album-2038d5a4": 1680,
+            "album-f1a7ebc0": 1680
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 525,
+            "esp-d45-selada": 700,
+            "esp-soft-molas": 700,
+            "esp-d33-soft-molas": 1050
+          }
+        },
+        {
+          "label": "3,40 m",
+          "basePrice": 7295.67,
+          "albumSurcharges": {
+            "album-1530178d": 1300,
+            "album-2038d5a4": 1820,
+            "album-f1a7ebc0": 1820
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 525,
+            "esp-d45-selada": 700,
+            "esp-soft-molas": 700,
+            "esp-d33-soft-molas": 1050
+          }
+        },
+        {
+          "label": "3,60 m",
+          "basePrice": 7724.77,
+          "albumSurcharges": {
+            "album-1530178d": 1350,
+            "album-2038d5a4": 1890,
+            "album-f1a7ebc0": 1890
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 525,
+            "esp-d45-selada": 700,
+            "esp-soft-molas": 700,
+            "esp-d33-soft-molas": 1050
+          }
+        },
+        {
+          "label": "3,80 m",
+          "basePrice": 8153.87,
+          "albumSurcharges": {
+            "album-1530178d": 1400,
+            "album-2038d5a4": 1960,
+            "album-f1a7ebc0": 1960
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 600,
+            "esp-d45-selada": 800,
+            "esp-soft-molas": 800,
+            "esp-d33-soft-molas": 1200
+          }
+        },
+        {
+          "label": "4,00 m",
+          "basePrice": 8582.97,
+          "albumSurcharges": {
+            "album-1530178d": 1500,
+            "album-2038d5a4": 2100,
+            "album-f1a7ebc0": 2100
+          },
+          "foamSurcharges": {
+            "esp-d33-soft": 600,
+            "esp-d45-selada": 800,
+            "esp-soft-molas": 800,
+            "esp-d33-soft-molas": 1200
+          }
+        }
+      ],
+      "priceAdjustmentPercent": 0,
+      "designAutoral": false,
+      "id": "brooklyn-sem-caixa-01"
     }
   ]
 }
