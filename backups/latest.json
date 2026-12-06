@@ -1,5 +1,5 @@
 {
-  "backup_date": "2026-11-22",
+  "backup_date": "2026-12-06",
   "total_products": 107,
   "products": [
     {
@@ -657,19 +657,19 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "measurements": {
+          "armWidth": 20,
+          "seatHeight": 45,
+          "totalDepth": 105,
+          "extendedDepth": 150
+        }
+      },
+      "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "Estrutura reforçada em madeira de eucalipto tratado, assentos com espuma de alta densidade (D33) selada para maior durabilidade e almofadas com fibra siliconada que garantem conforto e excelente recuperação.",
       "displaySizeLabel": "2,00 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "totalDepth": 105,
-          "extendedDepth": 150,
-          "seatHeight": 45,
-          "armWidth": 20
-        }
-      },
-      "designAutoral": false
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "retratil-londres",
@@ -1983,16 +1983,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
-      "disponibilidade": true,
-      "longDescription": "Estrutura em eucalipto tratado, assentos retráteis com espuma D33 selada e almofadas em fibra siliconada para máximo conforto.\nSistema sem caixa, garantindo leveza visual e melhor aproveitamento do espaço.",
-      "displaySizeLabel": "2,00 m",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "measurements": {
           "armWidth": 20
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "Estrutura em eucalipto tratado, assentos retráteis com espuma D33 selada e almofadas em fibra siliconada para máximo conforto.\nSistema sem caixa, garantindo leveza visual e melhor aproveitamento do espaço.",
+      "displaySizeLabel": "2,00 m",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "cama-londres",
@@ -2209,19 +2209,19 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "measurements": {
+          "armWidth": 10,
+          "seatHeight": 45,
+          "totalDepth": 105,
+          "extendedDepth": 145
+        }
+      },
+      "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos retráteis com espuma D33 selada e almofadas em fibra siliconada para máximo conforto.\nSistema sem caixa, garantindo leveza visual e melhor aproveitamento do espaço.",
       "displaySizeLabel": "2,00 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "seatHeight": 45,
-          "totalDepth": 105,
-          "extendedDepth": 145,
-          "armWidth": 10
-        }
-      },
-      "designAutoral": false
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "canto-aspen-deck",
@@ -3026,17 +3026,17 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        }
+      },
+      "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "",
       "displaySizeLabel": "2,60 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      },
-      "designAutoral": false
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "living-viena",
@@ -3691,19 +3691,19 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "measurements": {
+          "armWidth": 25,
+          "seatDepth": 75,
+          "seatHeight": 42,
+          "totalDepth": 95
+        }
+      },
       "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "seatDepth": 75,
-          "totalDepth": 95,
-          "seatHeight": 42,
-          "armWidth": 25
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "living-cannes",
@@ -3919,17 +3919,17 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        }
+      },
       "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "living-suica",
@@ -4132,23 +4132,23 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        },
+        "measurements": {
+          "armWidth": 20,
+          "seatDepth": 75,
+          "seatHeight": 45,
+          "totalDepth": 87
+        }
+      },
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "seatHeight": 45,
-          "armWidth": 20,
-          "seatDepth": 75,
-          "totalDepth": 87
-        },
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "living-texas",
@@ -4586,17 +4586,17 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        }
+      },
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33  e almofadas em fibra siliconada.\nDesign lounge com acabamento em gomos, unindo conforto, amplitude e estilo contemporâneo.",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "fixo-louvre",
@@ -6579,16 +6579,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
-      "disponibilidade": true,
-      "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
-      "displaySizeLabel": "2,60 m",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "sideChoice": {
           "chaiseOrCorner": true
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
+      "displaySizeLabel": "2,60 m",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "ilha-orla",
@@ -6804,18 +6804,18 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
+      "configuration": {
+        "measurements": {
+          "armWidth": 10,
+          "seatHeight": 42,
+          "totalDepth": 170
+        }
+      },
       "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
       "displaySizeLabel": "2,40 m x 1,70",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "totalDepth": 170,
-          "seatHeight": 42,
-          "armWidth": 10
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "ilha-gomos",
@@ -7035,16 +7035,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "A consultar",
-      "designAutoral": true,
-      "disponibilidade": true,
-      "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
-      "displaySizeLabel": "2,40 m x 1,70",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "sideChoice": {
           "chaiseOrCorner": true
         }
-      }
+      },
+      "designAutoral": true,
+      "disponibilidade": true,
+      "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
+      "displaySizeLabel": "2,40 m x 1,70",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "puff01",
@@ -7412,16 +7412,16 @@
       "dimensions": "60x60",
       "description": "",
       "prazoEntrega": "",
-      "disponibilidade": true,
-      "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "measurements": {
-          "totalDepth": 65,
-          "seatHeight": 45
+          "seatHeight": 45,
+          "totalDepth": 65
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "\n\nEstrutura em eucalipto tratado, assentos em espuma D33 selada e almofadas em fibra siliconada para máximo conforto e durabilidade.\nBase elevada com pés em aço carbono, garantindo resistência, estabilidade e estética moderna.",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "san-juan",
@@ -8249,16 +8249,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
-      "disponibilidade": true,
-      "longDescription": "",
-      "displaySizeLabel": "Casal padrão",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "allowedFoamIds": [
           "esp-d33-selada"
         ]
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "",
+      "displaySizeLabel": "Casal padrão",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "concept-modular",
@@ -8696,12 +8696,12 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {},
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "Sofá moderno com almofadas soltas e assentos amplos, proporcionando máximo conforto. Estrutura em madeira de eucalipto, almofadas em fibra de silicone e assentos com espuma D33 + soft, garantindo durabilidade, firmeza e maciez em um design clean e sofisticado.",
       "displaySizeLabel": "2,20 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {}
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "urban",
@@ -9354,16 +9354,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        }
+      },
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "Sofá Fluid 02, com design orgânico de curvas suaves e formas contínuas que trazem leveza e sofisticação ao ambiente. Produzido em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone, com base elevada e acabamento linear dourado que valoriza o conjunto.",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "fluid-03",
@@ -9794,16 +9794,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
-      "disponibilidade": true,
-      "longDescription": "Sofá Fluid 04, com linhas orgânicas e design fluido que trazem modernidade e exclusividade ao ambiente. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone para máximo conforto e durabilidade.",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
+          "arm": true,
+          "chaiseOrCorner": false
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "Sofá Fluid 04, com linhas orgânicas e design fluido que trazem modernidade e exclusividade ao ambiente. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone para máximo conforto e durabilidade.",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "fluid-05",
@@ -10018,16 +10018,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
-      "disponibilidade": true,
-      "longDescription": "Sofá Fluid 01, com linhas orgânicas e design fluido que trazem modernidade e exclusividade ao ambiente. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone para máximo conforto e durabilidade.",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
+          "arm": true,
+          "chaiseOrCorner": false
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "Sofá Fluid 01, com linhas orgânicas e design fluido que trazem modernidade e exclusividade ao ambiente. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone para máximo conforto e durabilidade.",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "fluid-06",
@@ -10242,16 +10242,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
-      "disponibilidade": true,
-      "longDescription": "Sofá Fluid 01, com linhas orgânicas e design fluido que destacam o ambiente com modernidade e exclusividade. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone, com base elevada e detalhe dourado que reforça seu padrão sofisticado.",
-      "priceAdjustmentPercent": 0,
       "configuration": {
         "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
+          "arm": true,
+          "chaiseOrCorner": false
         }
       },
-      "designAutoral": false
+      "designAutoral": false,
+      "disponibilidade": true,
+      "longDescription": "Sofá Fluid 01, com linhas orgânicas e design fluido que destacam o ambiente com modernidade e exclusividade. Estrutura em madeira de eucalipto, espuma D33 soft e almofadas em fibra de silicone, com base elevada e detalhe dourado que reforça seu padrão sofisticado.",
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "elegance-02",
@@ -11343,17 +11343,17 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "measurements": {
+          "seatHeight": 42,
+          "totalDepth": 170
+        }
+      },
+      "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "Sofá Lounge 02, modular e extremamente confortável, com assento amplo estilo ilha e encosto móvel que permite ajustar a posição para diferentes momentos de uso. Ideal para ambientes modernos e versáteis. Estrutura em madeira de eucalipto, espuma D33 soft para máximo conforto e resistência.",
       "displaySizeLabel": "3,00 m ",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "totalDepth": 170,
-          "seatHeight": 42
-        }
-      },
-      "designAutoral": false
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "lounge-03",
@@ -12706,18 +12706,18 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "measurements": {
+          "armWidth": 10,
+          "seatHeight": 45,
+          "totalDepth": 170
+        }
+      },
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "Estrutura em eucalipto tratado, assentos em espuma D33 soft e encostos móveis com ajuste manual.\nDesign tipo ilha com acabamento em gomos, unindo conforto, versatilidade e identidade moderna.",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "totalDepth": 170,
-          "seatHeight": 45,
-          "armWidth": 10
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "elegance-03",
@@ -15129,25 +15129,25 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "sideChoice": {
+          "arm": false,
+          "chaiseOrCorner": true
+        },
+        "measurements": {
+          "armWidth": 20,
+          "seatDepth": 75,
+          "backHeight": 75,
+          "seatHeight": 42,
+          "totalDepth": 90,
+          "extendedDepth": 130
+        }
+      },
       "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "Modelo modular de estética minimalista, com estrutura em eucalipto, almofadas em fibra siliconada e conforto amplo para diferentes composições.",
       "displaySizeLabel": "2,40 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": true,
-          "arm": false
-        },
-        "measurements": {
-          "seatHeight": 42,
-          "backHeight": 75,
-          "seatDepth": 75,
-          "totalDepth": 90,
-          "extendedDepth": 130,
-          "armWidth": 20
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "oasis",
@@ -15394,16 +15394,16 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        }
+      },
       "designAutoral": false,
       "disponibilidade": true,
       "longDescription": "",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "brooklyn-linear",
@@ -15620,20 +15620,20 @@
       "dimensions": "",
       "description": "",
       "prazoEntrega": "",
+      "configuration": {
+        "measurements": {
+          "armWidth": 20,
+          "seatDepth": 80,
+          "backHeight": 65,
+          "seatHeight": 40,
+          "totalDepth": 100
+        }
+      },
       "designAutoral": true,
       "disponibilidade": true,
       "longDescription": "",
       "displaySizeLabel": "4,00 m",
-      "priceAdjustmentPercent": 0,
-      "configuration": {
-        "measurements": {
-          "totalDepth": 100,
-          "seatHeight": 40,
-          "seatDepth": 80,
-          "backHeight": 65,
-          "armWidth": 20
-        }
-      }
+      "priceAdjustmentPercent": 0
     },
     {
       "id": "sofa-cama-m01",
@@ -16077,33 +16077,10 @@
       "priceAdjustmentPercent": 0
     },
     {
-      "configuration": {
-        "measurements": {
-          "totalDepth": 92,
-          "seatHeight": 45,
-          "armWidth": 25,
-          "seatDepth": 75
-        }
-      },
+      "id": "horizon-reto-01",
       "name": "Horizon Reto 01",
-      "price": 5904.2,
-      "description": "",
-      "longDescription": "",
       "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/2e2faeb5-8808-449e-b83e-73ff5f97eae4.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/2e2faeb5-8808-449e-b83e-73ff5f97eae4.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e0593a75-64c0-471c-8359-090adcfcb45c.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/21963f08-f59d-410e-93be-74ff8e56e71e.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/a419757e-ec80-4f78-af6e-182ce7a310e0.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/d576260c-23ae-4abf-a2a3-e0f8d2ac132e.jpg"
-      ],
-      "category": "fixo",
-      "dimensions": "",
-      "colors": [],
-      "fabrics": [],
-      "disponibilidade": true,
-      "prazoEntrega": "",
-      "bestseller": true,
+      "price": 5904.2,
       "sizes": [
         {
           "label": "1,60 m",
@@ -16301,43 +16278,39 @@
           }
         }
       ],
-      "priceAdjustmentPercent": 0,
-      "displaySizeLabel": "3,80 m",
-      "designAutoral": false,
-      "id": "horizon-reto-01"
-    },
-    {
+      "colors": [],
+      "images": [
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/2e2faeb5-8808-449e-b83e-73ff5f97eae4.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e0593a75-64c0-471c-8359-090adcfcb45c.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/21963f08-f59d-410e-93be-74ff8e56e71e.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/a419757e-ec80-4f78-af6e-182ce7a310e0.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/d576260c-23ae-4abf-a2a3-e0f8d2ac132e.jpg"
+      ],
+      "fabrics": [],
+      "category": "fixo",
+      "bestseller": true,
+      "dimensions": "",
+      "description": "",
+      "prazoEntrega": "",
       "configuration": {
-        "sideChoice": {
-          "chaiseOrCorner": false,
-          "arm": true
-        },
         "measurements": {
-          "seatHeight": 45,
+          "armWidth": 25,
           "seatDepth": 75,
-          "totalDepth": 90,
-          "armWidth": 15
+          "seatHeight": 45,
+          "totalDepth": 92
         }
       },
-      "name": "Atelier Reto 02",
-      "price": 3046.22,
-      "description": "",
-      "longDescription": "",
-      "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/0122ae1d-6565-491c-ab12-ea9e905cbcc8.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/0122ae1d-6565-491c-ab12-ea9e905cbcc8.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e429ce68-5ee0-4107-957f-7edc673a69c4.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/b444dc7c-22b8-427f-89df-43e7ae477031.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/378b2224-5475-43e0-8236-0a61a53736a7.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/df942d85-b094-43a0-8b5c-d92ece72b40e.jpg"
-      ],
-      "category": "fixo",
-      "dimensions": "",
-      "colors": [],
-      "fabrics": [],
+      "designAutoral": false,
       "disponibilidade": true,
-      "prazoEntrega": "",
-      "bestseller": false,
+      "longDescription": "",
+      "displaySizeLabel": "3,80 m",
+      "priceAdjustmentPercent": 0
+    },
+    {
+      "id": "atelier-reto-02",
+      "name": "Atelier Reto 02",
+      "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/0122ae1d-6565-491c-ab12-ea9e905cbcc8.jpg",
+      "price": 3046.22,
       "sizes": [
         {
           "label": "1,60 m",
@@ -16520,29 +16493,42 @@
           }
         }
       ],
-      "priceAdjustmentPercent": 0,
+      "colors": [],
+      "images": [
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/0122ae1d-6565-491c-ab12-ea9e905cbcc8.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e429ce68-5ee0-4107-957f-7edc673a69c4.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/b444dc7c-22b8-427f-89df-43e7ae477031.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/378b2224-5475-43e0-8236-0a61a53736a7.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/df942d85-b094-43a0-8b5c-d92ece72b40e.jpg"
+      ],
+      "fabrics": [],
+      "category": "fixo",
+      "bestseller": false,
+      "dimensions": "",
+      "description": "",
+      "prazoEntrega": "",
+      "configuration": {
+        "sideChoice": {
+          "arm": true,
+          "chaiseOrCorner": false
+        },
+        "measurements": {
+          "armWidth": 15,
+          "seatDepth": 75,
+          "seatHeight": 45,
+          "totalDepth": 90
+        }
+      },
       "designAutoral": true,
-      "id": "atelier-reto-02"
+      "disponibilidade": true,
+      "longDescription": "",
+      "priceAdjustmentPercent": 0
     },
     {
-      "configuration": {},
+      "id": "brooklyn-sem-caixa-01",
       "name": "Brooklyn sem caixa 01",
-      "price": 3433.77,
-      "description": "",
-      "longDescription": "",
       "image": "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3c009cdf-82ad-4b67-9de8-766746967307.jpg",
-      "images": [
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3c009cdf-82ad-4b67-9de8-766746967307.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/6ad90344-4ab3-49f1-b9fb-194217143e7c.jpg",
-        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e84b4810-1181-4d88-8f41-e8e99be73287.jpg"
-      ],
-      "category": "sofa-cama",
-      "dimensions": "",
-      "colors": [],
-      "fabrics": [],
-      "disponibilidade": true,
-      "prazoEntrega": "",
-      "bestseller": false,
+      "price": 3433.77,
       "sizes": [
         {
           "label": "1,60 m",
@@ -16740,9 +16726,23 @@
           }
         }
       ],
-      "priceAdjustmentPercent": 0,
+      "colors": [],
+      "images": [
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/3c009cdf-82ad-4b67-9de8-766746967307.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/6ad90344-4ab3-49f1-b9fb-194217143e7c.jpg",
+        "https://raw.githubusercontent.com/danilo111727-code/sofa-king-frontend/main/public/images/uploads/e84b4810-1181-4d88-8f41-e8e99be73287.jpg"
+      ],
+      "fabrics": [],
+      "category": "sofa-cama",
+      "bestseller": false,
+      "dimensions": "",
+      "description": "",
+      "prazoEntrega": "",
+      "configuration": {},
       "designAutoral": false,
-      "id": "brooklyn-sem-caixa-01"
+      "disponibilidade": true,
+      "longDescription": "",
+      "priceAdjustmentPercent": 0
     }
   ]
 }
